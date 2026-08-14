@@ -10,6 +10,7 @@ import projectsRouter from './routes/projects.js';
 const app = express();
 const PORT = process.env.PORT || 4000;
 
+//Frontend URL
 app.use(cors({ origin: process.env.CLIENT_ORIGIN || '*' }));
 app.use(express.json());
 
